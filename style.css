@@ -1,0 +1,40 @@
+body {
+  padding: 20px;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  width: 220px;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 6px grey;
+}
+
+.status {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 8px;
+}
+
+.green {
+  background: green;
+}
+.red {
+  background: red;
+}
+
+.item {
+  margin-bottom: 20px;
+}
+
+h3 {
+  margin: 5px 0;
+}
